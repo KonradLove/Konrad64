@@ -1,0 +1,72 @@
+# Blender 4.2.2 LTS MTL File: 'Castle.blend'
+# www.blender.org
+
+newmtl Bricks
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Castle/bricks.png
+
+newmtl Grass
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Castle/grass.png
+
+newmtl Path
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Castle/path.png
+
+newmtl Roof
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Castle/roof.png
+
+newmtl Sand
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Castle/sand.png
+
+newmtl Underwater
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Castle/underwater.png
+
+newmtl Walls
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Castle/wall.png

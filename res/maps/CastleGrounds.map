@@ -1,0 +1,6 @@
+Castle
+50
+grass,sand,roof,wall,path,bricks,underwater
+Tree,Window,Window2,Flag
+-11.37 1.05 132.49
+0.07 0.111 -22.13 1 1 1 0 -1.570793 0 door destination=castleinterior

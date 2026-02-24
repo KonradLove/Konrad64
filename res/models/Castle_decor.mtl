@@ -1,0 +1,42 @@
+# Blender 4.2.2 LTS MTL File: 'Castle.blend'
+# www.blender.org
+
+newmtl Flag
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Castle/Flag.png
+
+newmtl Tree
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Tree.png
+map_d C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Tree.png
+
+newmtl Window
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Castle/Window.png
+map_d C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Castle/Window.png
+
+newmtl Window2
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Castle/Window2.png
+map_d C:/Users/davko/Xaverian/OneDrive - Xaverian College/Documents/CS/Projects/CSProject/res/textures/Castle/Window2.png

@@ -1,0 +1,8 @@
+CastleInterior
+50
+Carpet,Banister,wall,path
+Window,Window2
+59.38 13.36 -1.49
+-24.54 12.7 13.37 1 1 1 0 -6.282045 0 door destination=castleinterior
+-24.43 12.68 -5.879999 1 1 1 0 2.980232E-08 0 door destination=castleinterior
+67.9 12.7 -4.03 1 1 1 0 -3.141598 0 door destination=castle
