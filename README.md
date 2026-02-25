@@ -1,4 +1,4 @@
-# Konrad64
+# Emina64
 A Mario 64 clone written in C# to test my engine
 
 I originally started working on this for my college coursework, but I eventually changed that project and just made this to test the C# game engine I was working on at the time.
